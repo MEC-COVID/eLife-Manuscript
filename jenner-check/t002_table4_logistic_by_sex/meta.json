@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_table4_logistic_by_sex",
+  "source_file": "MEC COVID_eLife SAS Code_proc.sas",
+  "source_blob_sha": "233fec3293e52f756a9f81a59f4bdf70148d58b4",
+  "source_commit": "a0250c111aa9d2a740c25a751fbfd11f7884641c",
+  "notes": "Table 4 PROC LOGISTIC models for males (allM) and females (allF), run unmodified on mock participants created in autoexec.sas (ALL, allM, allF)"
+}

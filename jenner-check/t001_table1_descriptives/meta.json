@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_table1_descriptives",
+  "source_file": "MEC COVID_eLife SAS Code_proc.sas",
+  "source_blob_sha": "233fec3293e52f756a9f81a59f4bdf70148d58b4",
+  "source_commit": "a0250c111aa9d2a740c25a751fbfd11f7884641c",
+  "notes": "Table 1 descriptive PROC FREQ/MEANS block (lines 6-22 of the proc file), run unmodified on 100 mock participants created in autoexec.sas with the same variable names"
+}

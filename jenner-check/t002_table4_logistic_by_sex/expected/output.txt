@@ -1,0 +1,250 @@
+                                                   The Jenner System               09:44 Sunday, November 29, 2026     1
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.ALLM       
+                                      Response Variable          cv19_b_q32      
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        50
+                                         Number of Observations Used        50
+
+                                                    Response Profile             
+                                         Probability modeled is cv19_b_q32='1'   
+
+                                       Ordered Value  cv19_b_q32  Total Frequency
+                                       -------------  ----------  ---------------
+                                                   1  1                        18
+                                                   2  0                        32
+
+                                                Class Level Information                           
+
+                                                                  Design Variables
+                      Class             Value                                                     
+                      ----------------  --------  --------  --------  --------  --------  --------
+                      MEC_Baseline_eth  B                1         0         0         0         0
+                                        H                0         1         0         0         0
+                                        J                0         0         1         0         0
+                                        L                0         0         0         1         0
+                                        O                0         0         0         0         1
+                                        W                0         0         0         0         0
+                      cv19_b_q15        N                0                                        
+                                        Y                1                                        
+                      cv19_b_q16        N                0                                        
+                                        Y                1                                        
+                      cv19_b_q17        N                0                                        
+                                        Y                1                                        
+                      cv19_b_q18        N                0                                        
+                                        Y                1                                        
+                      cv19_b_q21        N                0                                        
+                                        Y                1                                        
+                      cv19_b_q22        N                0                                        
+                                        Y                1                                        
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                67.342                    80.748
+                                  SC                 69.254                   107.516
+                                  -2 Log L           65.342                    52.748
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     12.5937        13      0.4797
+                                   Score                11.2252        13      0.5920
+                                   Wald                  8.2523        13      0.8268
+
+                                              Type 3 Analysis of Effects                 
+
+                              Effect                      DF  Wald Chi-Square  Pr > ChiSq
+                              --------------------  --------  ---------------  ----------
+                              MEC_Baseline_eth             5           1.4678      0.9168
+                              cv19_b_q15                   1           0.5242      0.4690
+                              cv19_b_q16                   1           1.8920      0.1690
+                              cv19_b_q17                   1           2.6905      0.1009
+                              cv19_b_q18                   1           0.1018      0.7497
+                              cv19_b_q21                   1           2.7353      0.0982
+                              cv19_b_q22                   1           0.0373      0.8468
+                              age_survey                   1           4.0947      0.0430
+                              MEC_Baseline_yrsschl         1           1.6850      0.1943
+
+                                       Analysis of Maximum Likelihood Estimates                            
+
+            Parameter                             DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+            --------------------  --------  --------  --------  --------------  ---------------  ----------
+            Intercept                              1  -11.6823          4.9208           5.6362      0.0176
+            MEC_Baseline_eth      B                1   -0.1650          1.1700           0.0199      0.8878
+            MEC_Baseline_eth      H                1    0.2533          1.5233           0.0276      0.8680
+            MEC_Baseline_eth      J                1    0.1369          1.6912           0.0066      0.9355
+            MEC_Baseline_eth      L                1    1.1637          1.3049           0.7952      0.3725
+            MEC_Baseline_eth      O                1    0.4709          1.5913           0.0876      0.7673
+            cv19_b_q15            Y                1   -0.5426          0.7494           0.5242      0.4690
+            cv19_b_q16            Y                1   -1.2794          0.9302           1.8920      0.1690
+            cv19_b_q17            Y                1    1.3678          0.8339           2.6905      0.1009
+            cv19_b_q18            Y                1    0.2910          0.9121           0.1018      0.7497
+            cv19_b_q21            Y                1   -1.7334          1.0481           2.7353      0.0982
+            cv19_b_q22            Y                1    0.2357          1.2201           0.0373      0.8468
+            age_survey                             1    0.1158          0.0572           4.0947      0.0430
+            MEC_Baseline_yrsschl                   1    0.2009          0.1547           1.6850      0.1943
+
+                                                 Odds Ratio Estimates                        
+
+                                                                   95% Wald Confidence Limits
+                          Effect                   Point Estimate                            
+                          -----------------------  --------------  ------------  ------------
+                          MEC_Baseline_eth B vs W           0.848         0.086         8.399
+                          MEC_Baseline_eth H vs W           1.288         0.065        25.506
+                          MEC_Baseline_eth J vs W           1.147         0.042        31.553
+                          MEC_Baseline_eth L vs W           3.202         0.248        41.320
+                          MEC_Baseline_eth O vs W           1.601         0.071        36.227
+                          cv19_b_q15 Y vs N                 0.581         0.134         2.525
+                          cv19_b_q16 Y vs N                 0.278         0.045         1.722
+                          cv19_b_q17 Y vs N                 3.927         0.766        20.128
+                          cv19_b_q18 Y vs N                 1.338         0.224         7.994
+                          cv19_b_q21 Y vs N                 0.177         0.023         1.378
+                          cv19_b_q22 Y vs N                 1.266         0.116        13.832
+                          age_survey                        1.123         1.004         1.256
+                          MEC_Baseline_yrsschl              1.222         0.903         1.656
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      75.7  Somers' D     0.514
+                             Percent Discordant      24.3  Gamma         0.514
+                             Percent Tied             0.0  Tau-a         0.242
+                             Pairs                    576  c             0.757
+
+                                                   The Jenner System               09:44 Sunday, November 29, 2026     2
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.ALLF       
+                                      Response Variable          cv19_b_q32      
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        50
+                                         Number of Observations Used        50
+
+                                                    Response Profile             
+                                         Probability modeled is cv19_b_q32='1'   
+
+                                       Ordered Value  cv19_b_q32  Total Frequency
+                                       -------------  ----------  ---------------
+                                                   1  1                        20
+                                                   2  0                        30
+
+                                                Class Level Information                           
+
+                                                                  Design Variables
+                      Class             Value                                                     
+                      ----------------  --------  --------  --------  --------  --------  --------
+                      MEC_Baseline_eth  B                1         0         0         0         0
+                                        H                0         1         0         0         0
+                                        J                0         0         1         0         0
+                                        L                0         0         0         1         0
+                                        O                0         0         0         0         1
+                                        W                0         0         0         0         0
+                      cv19_b_q15        N                0                                        
+                                        Y                1                                        
+                      cv19_b_q16        N                0                                        
+                                        Y                1                                        
+                      cv19_b_q17        N                0                                        
+                                        Y                1                                        
+                      cv19_b_q18        N                0                                        
+                                        Y                1                                        
+                      cv19_b_q21        N                0                                        
+                                        Y                1                                        
+                      cv19_b_q22        N                0                                        
+                                        Y                1                                        
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                69.301                    75.179
+                                  SC                 71.213                   101.947
+                                  -2 Log L           67.301                    47.179
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     20.1226        13      0.0922
+                                   Score                17.0564        13      0.1967
+                                   Wald                 11.4608        13      0.5723
+
+                                              Type 3 Analysis of Effects                 
+
+                              Effect                      DF  Wald Chi-Square  Pr > ChiSq
+                              --------------------  --------  ---------------  ----------
+                              MEC_Baseline_eth             5           6.4810      0.2622
+                              cv19_b_q15                   1           0.1635      0.6859
+                              cv19_b_q16                   1           1.4549      0.2277
+                              cv19_b_q17                   1           0.2105      0.6464
+                              cv19_b_q18                   1           0.0232      0.8788
+                              cv19_b_q21                   1           4.7714      0.0289
+                              cv19_b_q22                   1           1.4952      0.2214
+                              age_survey                   1           0.0807      0.7763
+                              MEC_Baseline_yrsschl         1           0.1518      0.6969
+
+                                       Analysis of Maximum Likelihood Estimates                            
+
+            Parameter                             DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+            --------------------  --------  --------  --------  --------------  ---------------  ----------
+            Intercept                              1    1.6202          4.7269           0.1175      0.7318
+            MEC_Baseline_eth      B                1   -0.5923          1.0805           0.3005      0.5835
+            MEC_Baseline_eth      H                1   -1.4971          1.4832           1.0189      0.3128
+            MEC_Baseline_eth      J                1    0.9423          1.7120           0.3029      0.5821
+            MEC_Baseline_eth      L                1   -2.2021          1.2653           3.0290      0.0818
+            MEC_Baseline_eth      O                1    1.2274          1.8910           0.4213      0.5163
+            cv19_b_q15            Y                1    0.3640          0.9002           0.1635      0.6859
+            cv19_b_q16            Y                1   -1.1175          0.9265           1.4549      0.2277
+            cv19_b_q17            Y                1   -0.4007          0.8733           0.2105      0.6464
+            cv19_b_q18            Y                1    0.1458          0.9565           0.0232      0.8788
+            cv19_b_q21            Y                1   -3.1875          1.4592           4.7714      0.0289
+            cv19_b_q22            Y                1   -1.3567          1.1095           1.4952      0.2214
+            age_survey                             1   -0.0164          0.0577           0.0807      0.7763
+            MEC_Baseline_yrsschl                   1    0.0618          0.1587           0.1518      0.6969
+
+                                                 Odds Ratio Estimates                        
+
+                                                                   95% Wald Confidence Limits
+                          Effect                   Point Estimate                            
+                          -----------------------  --------------  ------------  ------------
+                          MEC_Baseline_eth B vs W           0.553         0.067         4.597
+                          MEC_Baseline_eth H vs W           0.224         0.012         4.095
+                          MEC_Baseline_eth J vs W           2.566         0.090        73.538
+                          MEC_Baseline_eth L vs W           0.111         0.009         1.320
+                          MEC_Baseline_eth O vs W           3.412         0.084       138.894
+                          cv19_b_q15 Y vs N                 1.439         0.247         8.401
+                          cv19_b_q16 Y vs N                 0.327         0.053         2.010
+                          cv19_b_q17 Y vs N                 0.670         0.121         3.710
+                          cv19_b_q18 Y vs N                 1.157         0.177         7.543
+                          cv19_b_q21 Y vs N                 0.041         0.002         0.721
+                          cv19_b_q22 Y vs N                 0.257         0.029         2.266
+                          age_survey                        0.984         0.879         1.101
+                          MEC_Baseline_yrsschl              1.064         0.779         1.452
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      84.5  Somers' D     0.690
+                             Percent Discordant      15.5  Gamma         0.690
+                             Percent Tied             0.0  Tau-a         0.338
+                             Pairs                    600  c             0.845
+
