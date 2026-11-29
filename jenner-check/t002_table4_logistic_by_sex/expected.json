@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-11-29T09:50:00Z",
+  "_captured_run_id": "r_cb4e612907f048dca0215ce6b1887e51",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.ALL has 100 observations and 39 variables.",
+    "NOTE: The data set WORK.ALLM has 50 observations and 39 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
